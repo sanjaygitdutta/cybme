@@ -1,0 +1,202 @@
+[
+  {
+    "id": "ncrp_1930",
+    "name": "National Cyber Crime Helpline (I4C)",
+    "category": "Emergency & Govt",
+    "phone": "1930",
+    "officialWebsite": "https://cybercrime.gov.in",
+    "note": "Call immediately within the Golden Hour to freeze fraudulent UPI/bank transfers."
+  },
+  {
+    "id": "sanchar_saathi",
+    "name": "Sanchar Saathi / Chakshu (DoT)",
+    "category": "Emergency & Govt",
+    "phone": "1930",
+    "officialWebsite": "https://sancharsaathi.gov.in",
+    "note": "Report suspected fraud calls, smishing SMS, lost phones, and check SIMs registered in your name."
+  },
+  {
+    "id": "rbi_cms",
+    "name": "RBI Complaint Management & Alert List",
+    "category": "Regulatory",
+    "phone": "14448",
+    "officialWebsite": "https://rbi.org.in",
+    "note": "Verify RBI-registered NBFCs and check the Alert List of unauthorized forex/trading platforms."
+  },
+  {
+    "id": "sebi_scores",
+    "name": "SEBI Investor Helpline & Broker Check",
+    "category": "Regulatory",
+    "phone": "1800227575",
+    "officialWebsite": "https://www.sebi.gov.in",
+    "note": "Verify whether a stock broker, investment advisor, or trading app is legally SEBI-registered."
+  },
+  {
+    "id": "npci_upi",
+    "name": "NPCI / UPI Dispute Resolution",
+    "category": "UPI & Payments",
+    "phone": "18001201740",
+    "officialWebsite": "https://www.npci.org.in",
+    "note": "Official UPI dispute portal. Remember: UPI PIN is never needed to receive money."
+  },
+  {
+    "id": "sbi",
+    "name": "State Bank of India (SBI)",
+    "category": "Banks",
+    "phone": "18001234",
+    "officialWebsite": "https://sbi.co.in",
+    "note": "Official SBI toll-free care (also 1800 2100). Real SBI service calls use 1600 series."
+  },
+  {
+    "id": "hdfc",
+    "name": "HDFC Bank",
+    "category": "Banks",
+    "phone": "18001600",
+    "officialWebsite": "https://www.hdfcbank.com",
+    "note": "Official HDFC Bank toll-free care (also 1800 2600). Never share OTP or install AnyDesk."
+  },
+  {
+    "id": "icici",
+    "name": "ICICI Bank",
+    "category": "Banks",
+    "phone": "18001080",
+    "officialWebsite": "https://www.icicibank.com",
+    "note": "Official ICICI Bank toll-free helpline. Beware fake Google Maps customer care numbers."
+  },
+  {
+    "id": "axis",
+    "name": "Axis Bank",
+    "category": "Banks",
+    "phone": "18604195555",
+    "officialWebsite": "https://www.axisbank.com",
+    "note": "Official Axis Bank care (also 1800 103 5577). Genuine alerts end with -T or -S."
+  },
+  {
+    "id": "kotak",
+    "name": "Kotak Mahindra Bank",
+    "category": "Banks",
+    "phone": "18602662666",
+    "officialWebsite": "https://www.kotak.com",
+    "note": "Official Kotak helpline (also 1800 209 0000 for card fraud)."
+  },
+  {
+    "id": "pnb",
+    "name": "Punjab National Bank (PNB)",
+    "category": "Banks",
+    "phone": "18001800",
+    "officialWebsite": "https://www.pnbindia.in",
+    "note": "Official PNB toll-free helpline (also 1800 2021)."
+  },
+  {
+    "id": "bob",
+    "name": "Bank of Baroda (BoB)",
+    "category": "Banks",
+    "phone": "18005700",
+    "officialWebsite": "https://www.bankofbaroda.in",
+    "note": "Official Bank of Baroda 24x7 customer care."
+  },
+  {
+    "id": "canara",
+    "name": "Canara Bank",
+    "category": "Banks",
+    "phone": "18001030",
+    "officialWebsite": "https://canarabank.com",
+    "note": "Official Canara Bank 24x7 toll-free helpline."
+  },
+  {
+    "id": "union_bank",
+    "name": "Union Bank of India",
+    "category": "Banks",
+    "phone": "1800222244",
+    "officialWebsite": "https://www.unionbankofindia.co.in",
+    "note": "Official Union Bank toll-free helpline."
+  },
+  {
+    "id": "indusind",
+    "name": "IndusInd Bank",
+    "category": "Banks",
+    "phone": "18602677777",
+    "officialWebsite": "https://www.indusind.com",
+    "note": "Official IndusInd Bank helpline."
+  },
+  {
+    "id": "phonepe",
+    "name": "PhonePe Support",
+    "category": "UPI & Payments",
+    "phone": "08068727374",
+    "officialWebsite": "https://support.phonepe.com",
+    "note": "Use in-app Help first. PhonePe never asks you to scan a QR code for cashback/refunds."
+  },
+  {
+    "id": "gpay",
+    "name": "Google Pay India Support",
+    "category": "UPI & Payments",
+    "phone": "18004190157",
+    "officialWebsite": "https://support.google.com/pay/india",
+    "note": "Official Google Pay India toll-free helpline."
+  },
+  {
+    "id": "paytm",
+    "name": "Paytm Payments & Fraud Care",
+    "category": "UPI & Payments",
+    "phone": "01204456456",
+    "officialWebsite": "https://paytm.com/care",
+    "note": "Official Paytm 24x7 helpline. Never complete KYC via screen-sharing apps."
+  },
+  {
+    "id": "uidai",
+    "name": "UIDAI (Aadhaar Helpline)",
+    "category": "Emergency & Govt",
+    "phone": "1947",
+    "officialWebsite": "https://myaadhaar.uidai.gov.in",
+    "note": "Lock Aadhaar biometrics via mAadhaar app or official portal to prevent AePS fraud."
+  },
+  {
+    "id": "epfo",
+    "name": "EPFO Grievance Portal",
+    "category": "Emergency & Govt",
+    "phone": "1800118005",
+    "officialWebsite": "https://www.epfindia.gov.in",
+    "note": "Official EPFO portal. Beware fake PF withdrawal agents on WhatsApp."
+  },
+  {
+    "id": "incometax",
+    "name": "Income Tax e-Filing Helpdesk",
+    "category": "Emergency & Govt",
+    "phone": "18001030025",
+    "officialWebsite": "https://www.incometax.gov.in",
+    "note": "Official Income Tax India portal. Genuine refund alerts never ask for card CVV or APK install."
+  },
+  {
+    "id": "jio",
+    "name": "Reliance Jio Care",
+    "category": "Telecom",
+    "phone": "198",
+    "officialWebsite": "https://www.jio.com",
+    "note": "Dial 198 for complaints or 199 for support. Ignore 10-digit SIM-deactivation threats."
+  },
+  {
+    "id": "airtel",
+    "name": "Airtel Care",
+    "category": "Telecom",
+    "phone": "198",
+    "officialWebsite": "https://www.airtel.in",
+    "note": "Dial 198 from Airtel SIM. Never dial *401* or *21* codes sent by strangers."
+  },
+  {
+    "id": "vi",
+    "name": "Vodafone Idea (Vi) Care",
+    "category": "Telecom",
+    "phone": "198",
+    "officialWebsite": "https://www.myvi.in",
+    "note": "Official Vi complaint helpline. Verify SIM-swap requests at official stores only."
+  },
+  {
+    "id": "indiapost",
+    "name": "India Post Customer Care",
+    "category": "Delivery & Logistics",
+    "phone": "18002666868",
+    "officialWebsite": "https://www.indiapost.gov.in",
+    "note": "Official India Post domain is indiapost.gov.in — NOT indiapost-track.top or .xyz."
+  }
+]

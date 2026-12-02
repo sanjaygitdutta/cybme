@@ -1,0 +1,15 @@
+# Initial offline seed of well-known phishing/scam patterns & test domains (refreshed online via URLhaus/OpenPhish)
+sbi-kyc-update.xyz
+hdfc-pan-verify.top
+icici-reward-claim.click
+indiapost-delivery-fee.top
+parivahan-echallan-pay.xyz
+rto-challan-apk.online
+epfo-claim-fast.site
+incometax-refund-in.click
+electricity-bill-urgent.xyz
+trai-sim-verify.online
+cbi-digital-notice.site
+paytm-cashback-qr.xyz
+testsafebrowsing.appspot.com
+malware.wicar.org

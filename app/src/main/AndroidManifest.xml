@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Store-Safe Phase 1 Permissions ONLY: Zero READ_SMS, READ_CALL_LOG, QUERY_ALL_PACKAGES, or Accessibility -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <!-- Google Play-compliant targeted package visibility (replaces QUERY_ALL_PACKAGES) -->
+    <queries>
+        <!-- Known Remote Access / Screen-Sharing apps frequently abused in scams -->
+        <package android:name="com.anydesk.anydeskandroid" />
+        <package android:name="com.teamviewer.quicksupport.market" />
+        <package android:name="com.teamviewer.teamviewer.market.mobile" />
+        <package android:name="com.teamviewer.host.market" />
+        <package android:name="com.carriez.flutter_hbb" />
+        <package android:name="com.sand.airdroid" />
+        <package android:name="com.sand.airdroidkid" />
+        <package android:name="com.zoho.assist.agent" />
+        <package android:name="com.splashtop.remote.pad.v2" />
+        <package android:name="com.awesun.control.oversea" />
+        <package android:name="com.alpemix.alpemix" />
+        <package android:name="com.rsupport.mvagent" />
+
+        <!-- Browser notification hygiene shortcut (Chrome site notifications cleanup) -->
+        <package android:name="com.android.chrome" />
+
+        <!-- UPI intent handoff after Safe QR inspection -->
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="upi" />
+        </intent>
+    </queries>
+
+    <application
+        android:name=".CybmeApplication"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Cybme"
+        android:usesCleartextTraffic="false">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:theme="@style/Theme.Cybme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <!-- Android Share Sheet: Scan shared text / SMS / WhatsApp messages & links -->
+            <intent-filter android:label="@string/share_check_scam">
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+            </intent-filter>
+
+            <!-- Android Share Sheet: Scan shared QR code images or suspicious screenshots -->
+            <intent-filter android:label="@string/share_check_image">
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="image/*" />
+            </intent-filter>
+        </activity>
+
+        <!-- Native Android CallScreeningService (Android 10+ / API 29+): Zero READ_CALL_LOG required -->
+        <service
+            android:name=".service.CybmeCallScreeningService"
+            android:exported="true"
+            android:permission="android.permission.BIND_SCREENING_SERVICE">
+            <intent-filter>
+                <action android:name="android.telecom.CallScreeningService" />
+            </intent-filter>
+        </service>
+    </application>
+</manifest>

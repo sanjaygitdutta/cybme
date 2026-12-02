@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Cybme</string>
+    <string name="share_check_scam">Check Scam with Cybme</string>
+    <string name="share_check_image">Scan QR / Screenshot with Cybme</string>
+</resources>
